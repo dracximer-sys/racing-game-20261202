@@ -1,0 +1,25 @@
+/* APEX RUSH — page chrome. The game itself is drawn on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a0f16;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#stage {
+  line-height: 0;
+}
+
+#game {
+  width: min(100vw, 177.78vh);
+  height: min(100vh, 56.25vw);
+  display: block;
+  background: #2f7a33;
+}
